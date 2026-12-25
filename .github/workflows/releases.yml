@@ -1,0 +1,42 @@
+# Publishes a GitHub release for every file in release-notes that has none yet.
+# The files are taken from the commit named in the first line of the note, or from the one that added the note.
+name: Releases
+on:
+  push:
+    branches: [main]
+    paths: ['release-notes/**', '.github/workflows/releases.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: releases
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Publish missing releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          newest=$(ls release-notes/v*.md | sort -V | tail -1)
+          for note in $(ls release-notes/v*.md | sort -V); do
+            tag=$(basename "$note" .md)
+            [[ "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+            if gh release view "$tag" >/dev/null 2>&1; then echo "$tag is there"; continue; fi
+            commit=$(sed -n '1s/^<!-- commit: \([0-9a-f]\{40\}\) -->$/\1/p' "$note")
+            [ -n "$commit" ] || commit=$(git log --diff-filter=A --format=%H -1 -- "$note")
+            git cat-file -e "$commit^{commit}"
+            sed '1{/^<!-- commit:/d}' "$note" > notes.md
+            rm -rf files; mkdir files
+            git show "$commit:windows/OrbitSetup.exe" > "files/OrbitSetup-${tag#v}.exe"
+            git show "$commit:android/Orbit.apk" > files/Orbit.apk
+            android=$(git show "$commit:android/orbit.json" | jq -r .version)
+            [[ "$android" =~ ^[0-9.]+$ ]]
+            mv files/Orbit.apk "files/Orbit-$android.apk"
+            latest=false; [ "$note" = "$newest" ] && latest=true
+            gh release create "$tag" files/* --target "$commit" --title "Orbit ${tag#v}" --notes-file notes.md --latest=$latest
+          done
