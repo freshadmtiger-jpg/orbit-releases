@@ -47,7 +47,7 @@ And people who run their own AI server. Orbit opens it in a panel on the right a
 ## Features
 
 - **Tab groups** with names and colours, sorted by site or, with your AI, by topic. Sorting can be undone or left on.
-- **Two sites side by side**, pinned tabs and three spaces in every profile.
+- **Two sites side by side**, pinned tabs and up to twelve named, coloured spaces in every profile.
 - **An address bar with suggestions** from tabs, bookmarks, history and commands. It opens in place.
 - **WireGuard, HTTP or SOCKS5 per profile.** No driver and no administrator rights. If the tunnel fails, the profile stays offline.
 - **Translation in place.** Links and buttons keep working, and one click brings the original back.
@@ -55,11 +55,15 @@ And people who run their own AI server. Orbit opens it in a panel on the right a
 - **Extensions from the Chrome Web Store** with their permissions explained before installing.
 - **Six themes**, each with a light version, any accent colour, and a new tab with a colour, a pattern or your photo.
 - **A password lock** after 15 or 30 minutes, one or three hours away, together with Windows or by a button.
-- **Ad blocking**, reading mode, video in its own window, notes and a password vault.
+- **Ad blocking**, reading mode, video in its own window and a password vault.
+- **Notes** in a panel on the right: search, pinning, autosave, a link to the page or the selected text.
+- **Moving in from another browser.** Bookmarks, history and extensions from Chrome, Edge, Opera, Brave, Yandex, Vivaldi, and bookmarks and history from Firefox. Export to a file as well. Passwords and cookies are never read.
+- **Default browser.** Links from other programs open in the Orbit that is already running.
+- **Interface size** from 50 to 120%, separate from the zoom of sites. Ctrl+Alt+0 brings back 100%.
 
 ### Android
 
-Tab groups, translation, your own accent colour and the password lock work on the phone too. Colour themes are for Windows only. There is no WireGuard and there are no extensions on Android.
+Tab groups, translation, your own accent colour, the password lock, the interface size and the default browser setting work on the phone too. Bookmarks are moved by an HTML file. Colour themes are for Windows only. There is no WireGuard and there are no extensions on Android.
 
 <p align="center"><img src="docs/screens/grid-phone-en.png" width="100%" alt="Orbit for Android: new tab, tab groups, translation, accent colour"></p>
 
