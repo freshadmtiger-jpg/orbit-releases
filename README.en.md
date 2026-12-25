@@ -1,0 +1,83 @@
+<p align="right"><a href="README.md">Русский</a> · <b>English</b></p>
+
+<p align="center"><img src="docs/screens/icon.png" width="96" alt=""></p>
+
+<h1 align="center">Orbit</h1>
+
+<p align="center">
+<b>A browser where every profile has its own network and your own AI translates the pages.</b><br>
+For Windows and Android.
+</p>
+
+<p align="center">
+<img alt="Windows version" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Ffreshadmtiger-jpg%2Forbit-releases%2Fmain%2Fwindows%2Forbit.json&query=%24.version&label=Windows%20version&labelColor=3a3f47&color=e8925a">
+<img alt="Android version" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Ffreshadmtiger-jpg%2Forbit-releases%2Fmain%2Fandroid%2Forbit.json&query=%24.version&label=Android%20version&labelColor=3a3f47&color=e8925a">
+<img alt="Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?labelColor=3a3f47">
+<img alt="Android 8 or newer" src="https://img.shields.io/badge/Android-8%2B-3ddc84?labelColor=3a3f47">
+<img alt="No licence specified" src="https://img.shields.io/badge/licence-not%20specified-6e7681?labelColor=3a3f47">
+</p>
+
+<p align="center"><b><a href="https://raw.githubusercontent.com/freshadmtiger-jpg/orbit-releases/main/windows/OrbitSetup.exe">Download for Windows</a> · <a href="https://raw.githubusercontent.com/freshadmtiger-jpg/orbit-releases/main/android/Orbit.apk">Download for Android</a></b></p>
+
+<p align="center">
+<a href="#who-it-is-for">Who it is for</a> · <a href="#features">Features</a> · <a href="#privacy">Privacy</a> · <a href="#limits">Limits</a> · <a href="#licence">Licence</a>
+</p>
+
+<p align="center"><img src="docs/screens/desktop-main.png" width="100%" alt="Orbit for Windows: tab groups on top, an article in English and the translator panel on the right"></p>
+
+## Download
+
+| | What | File |
+|---|---|---|
+| **Windows** | Windows 10 and 11, 64-bit | [OrbitSetup.exe](https://raw.githubusercontent.com/freshadmtiger-jpg/orbit-releases/main/windows/OrbitSetup.exe) |
+| **Android** | Android 8 or newer | [Orbit.apk](https://raw.githubusercontent.com/freshadmtiger-jpg/orbit-releases/main/android/Orbit.apk) |
+
+Windows may warn about an unknown publisher. Choose "More info" → "Run anyway". Android will ask you to allow installing from the browser or file manager. After that Orbit looks for new versions itself: on Windows an update is installed at the next start, on the phone you confirm it.
+
+## Who it is for
+
+People who keep work, private life and several networks in one browser. Each profile has its own sign-ins, tabs, bookmarks and its own proxy or WireGuard.
+
+And people who run their own AI server. Orbit opens it in a panel on the right and uses it to translate pages and sort tabs.
+
+<p align="center"><img src="docs/screens/grid-desktop-en.png" width="100%" alt="Suggestions in the address bar, two sites side by side, a new tab with a pattern, light theme, Ocean theme, own accent colour"></p>
+
+<p align="center"><sub>The sites in the screenshots are made up, the interface is real. It is shown in Russian and is also available in English and Ukrainian.</sub></p>
+
+## Features
+
+- **Tab groups** with names and colours, sorted by site or, with your AI, by topic. Sorting can be undone or left on.
+- **Two sites side by side**, pinned tabs and three spaces in every profile.
+- **An address bar with suggestions** from tabs, bookmarks, history and commands. It opens in place.
+- **WireGuard, HTTP or SOCKS5 per profile.** No driver and no administrator rights. If the tunnel fails, the profile stays offline.
+- **Translation in place.** Links and buttons keep working, and one click brings the original back.
+- **AI chat over the page**, which does not move the page.
+- **Extensions from the Chrome Web Store** with their permissions explained before installing.
+- **Six themes**, each with a light version, any accent colour, and a new tab with a colour, a pattern or your photo.
+- **A password lock** after 15 or 30 minutes, one or three hours away, together with Windows or by a button.
+- **Ad blocking**, reading mode, video in its own window, notes and a password vault.
+
+### Android
+
+Tab groups, translation, your own accent colour and the password lock work on the phone too. Colour themes are for Windows only. There is no WireGuard and there are no extensions on Android.
+
+<p align="center"><img src="docs/screens/grid-phone-en.png" width="100%" alt="Orbit for Android: new tab, tab groups, translation, accent colour"></p>
+
+## Privacy
+
+- Orbit collects nothing. Profiles, history, notes and your photo stay on the device.
+- Apart from the sites you open, it contacts GitHub for new versions, the Chrome Web Store for extension updates and the sites on your new tab for their icons.
+- You enter the AI token yourself. It is sent only to your own server, and so is the text you translate.
+- Only a salted hash of the password is stored.
+
+## Limits
+
+- The password hides the windows but does not encrypt the profile files on the disk. A forgotten password cannot be recovered.
+- Themes, Chrome apps and Manifest V2 extensions cannot be installed. Extensions that need the side panel or address bar commands work only in part.
+- Ads built into the video itself may remain.
+- Translation, chat and sorting by topic need your own AI server.
+- The Windows and Android versions do not sync with each other.
+
+## Licence
+
+No licence has been specified yet. The Google Sans font is under the [SIL Open Font License](font-license.txt), and the ad domains come from [StevenBlack/hosts](https://github.com/StevenBlack/hosts). Google, Chrome, Windows and Android are trademarks of their owners, and Orbit is not affiliated with them.
