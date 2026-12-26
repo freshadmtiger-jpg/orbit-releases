@@ -55,11 +55,14 @@ And people who run their own AI server. Orbit opens it in a panel on the right a
 - **Extensions from the Chrome Web Store** with their permissions explained before installing.
 - **Six themes**, each with a light version, any accent colour, and a new tab with a colour, a pattern or your photo.
 - **A password lock** after 15 or 30 minutes, one or three hours away, together with Windows or by a button.
-- **Ad blocking**, reading mode, video in its own window and a password vault.
+- **Ad blocking**, video in its own window and a password vault.
 - **Notes** in a panel on the right: search, pinning, autosave, a link to the page or the selected text.
+- **History by day.** History, cookies and site cache are cleared separately.
+- **Reading mode** for articles and AI chats: just the text, in your size and font.
 - **Moving in from another browser.** Bookmarks, history and extensions from Chrome, Edge, Opera, Brave, Yandex, Vivaldi, and bookmarks and history from Firefox. Export to a file as well. Passwords and cookies are never read.
 - **Default browser.** Links from other programs open in the Orbit that is already running.
 - **Interface size** from 50 to 120%, separate from the zoom of sites. Ctrl+Alt+0 brings back 100%.
+- **Site zoom** for all sites at once, 50 to 300%. A zoom chosen on a site is remembered for it. On Android it is the text size.
 
 ### Android
 
