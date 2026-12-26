@@ -124,4 +124,4 @@ socks5://127.0.0.1:1080
 
 ## Лицензия
 
-Лицензия пока не указана. Шрифт Google Sans распространяется по [SIL Open Font License](font-license.txt), список рекламных доменов взят из [StevenBlack/hosts](https://github.com/StevenBlack/hosts). Google, Chrome, Windows и Android являются товарными знаками своих владельцев, Orbit с ними не связан.
+Лицензия пока не указана. Шрифт Google Sans распространяется по [SIL Open Font License](font-license.txt), значки [Phosphor](https://phosphoricons.com) по [лицензии MIT](icons-license.txt), список рекламных доменов взят из [StevenBlack/hosts](https://github.com/StevenBlack/hosts). Google, Chrome, Windows и Android являются товарными знаками своих владельцев, Orbit с ними не связан.

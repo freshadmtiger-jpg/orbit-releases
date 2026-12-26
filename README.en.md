@@ -84,4 +84,4 @@ Tab groups, translation, your own accent colour, the password lock, the interfac
 
 ## Licence
 
-No licence has been specified yet. The Google Sans font is under the [SIL Open Font License](font-license.txt), and the ad domains come from [StevenBlack/hosts](https://github.com/StevenBlack/hosts). Google, Chrome, Windows and Android are trademarks of their owners, and Orbit is not affiliated with them.
+No licence has been specified yet. The Google Sans font is under the [SIL Open Font License](font-license.txt), the [Phosphor](https://phosphoricons.com) icons are under the [MIT licence](icons-license.txt), and the ad domains come from [StevenBlack/hosts](https://github.com/StevenBlack/hosts). Google, Chrome, Windows and Android are trademarks of their owners, and Orbit is not affiliated with them.
