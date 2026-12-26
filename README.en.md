@@ -48,8 +48,9 @@ And people who run their own AI server. Orbit opens it in a panel on the right a
 
 - **Tab groups** with names and colours, sorted by site or, with your AI, by topic. Sorting can be undone or left on. Groups are saved in a row under the address bar and stay there when closed.
 - **Two sites side by side**, pinned tabs that fold to the icon of the site, and up to twelve named, coloured spaces in every profile.
+- **Separate windows.** Pull a tab or a whole group out into its own window and back again without reloading the page.
 - **An address bar with suggestions** from tabs, bookmarks, history and commands. It opens in place.
-- **WireGuard, HTTP or SOCKS5 per profile.** No driver and no administrator rights. If the tunnel fails, the profile stays offline.
+- **WireGuard, HTTP or SOCKS5 per profile.** No driver and no administrator rights. If the tunnel fails, the profile stays offline. Turning it on or off does not sign you out of sites.
 - **Translation in place.** Links and buttons keep working, and one click brings the original back.
 - **AI chat over the page**, which does not move the page. The same chat takes browser commands such as “close the second tab”.
 - **Extensions from the Chrome Web Store** with their permissions explained before installing.
@@ -64,13 +65,14 @@ And people who run their own AI server. Orbit opens it in a panel on the right a
 - **History by day.** History, cookies and site cache are cleared separately.
 - **Reading mode** for articles and AI chats: just the text, in your size and font.
 - **Moving in from another browser.** Bookmarks, history and extensions from Chrome, Edge, Opera, Brave, Yandex, Vivaldi, and bookmarks and history from Firefox. Saved tab groups come along from Chrome and its relatives, and a second browser profile gets its own profile in Orbit. Export to a file as well. Passwords and cookies are never read.
+- **A short first setup**: language, look, moving in and the default browser. Any step can be skipped.
 - **Default browser.** Links from other programs open in the Orbit that is already running.
 - **Interface size** from 50 to 120%, separate from the zoom of sites. Ctrl+Alt+0 brings back 100%.
 - **Site zoom** for all sites at once, 50 to 300%. A zoom chosen on a site is remembered for it. On Android it is the text size.
 
 ### Android
 
-Tab groups, translation, your own accent colour, the password lock, incognito, the interface size and the default browser setting work on the phone too. Bookmarks are moved by an HTML file. Colour themes are for Windows only. There is no WireGuard and there are no extensions on Android.
+Tab groups, saved ones too, translation, reading mode, history by day, your own accent colour, the password lock, incognito, the interface size and the default browser setting work on the phone too. Bookmarks are moved by an HTML file. Colour themes are for Windows only. There is no WireGuard and there are no extensions on Android.
 
 <p align="center"><img src="docs/screens/grid-phone-en.png" width="100%" alt="Orbit for Android: new tab, tab groups, translation, accent colour"></p>
 
