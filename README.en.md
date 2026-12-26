@@ -46,27 +46,31 @@ And people who run their own AI server. Orbit opens it in a panel on the right a
 
 ## Features
 
-- **Tab groups** with names and colours, sorted by site or, with your AI, by topic. Sorting can be undone or left on.
-- **Two sites side by side**, pinned tabs and up to twelve named, coloured spaces in every profile.
+- **Tab groups** with names and colours, sorted by site or, with your AI, by topic. Sorting can be undone or left on. Groups are saved in a row under the address bar and stay there when closed.
+- **Two sites side by side**, pinned tabs that fold to the icon of the site, and up to twelve named, coloured spaces in every profile.
 - **An address bar with suggestions** from tabs, bookmarks, history and commands. It opens in place.
 - **WireGuard, HTTP or SOCKS5 per profile.** No driver and no administrator rights. If the tunnel fails, the profile stays offline.
 - **Translation in place.** Links and buttons keep working, and one click brings the original back.
-- **AI chat over the page**, which does not move the page.
+- **AI chat over the page**, which does not move the page. The same chat takes browser commands such as “close the second tab”.
 - **Extensions from the Chrome Web Store** with their permissions explained before installing.
 - **Six themes**, each with a light version, any accent colour, and a new tab with a colour, a pattern or your photo.
+- **Incognito.** A separate window that leaves no history, cookies or cache on the disk. Sites see a random ordinary computer, and the window can ask for a password.
+- **Links to Zoom, Telegram and other programs** open after a question, which can be remembered for a site.
+- **A narrow window**, down to about 400 pixels. Buttons that do not fit move to the menu.
+- **A quick start and less memory**: only the open tab is loaded, and forgotten ones go to sleep.
 - **A password lock** after 15 or 30 minutes, one or three hours away, together with Windows or by a button.
 - **Ad blocking**, video in its own window and a password vault.
 - **Notes** in a panel on the right: search, pinning, autosave, a link to the page or the selected text.
 - **History by day.** History, cookies and site cache are cleared separately.
 - **Reading mode** for articles and AI chats: just the text, in your size and font.
-- **Moving in from another browser.** Bookmarks, history and extensions from Chrome, Edge, Opera, Brave, Yandex, Vivaldi, and bookmarks and history from Firefox. Export to a file as well. Passwords and cookies are never read.
+- **Moving in from another browser.** Bookmarks, history and extensions from Chrome, Edge, Opera, Brave, Yandex, Vivaldi, and bookmarks and history from Firefox. Saved tab groups come along from Chrome and its relatives, and a second browser profile gets its own profile in Orbit. Export to a file as well. Passwords and cookies are never read.
 - **Default browser.** Links from other programs open in the Orbit that is already running.
 - **Interface size** from 50 to 120%, separate from the zoom of sites. Ctrl+Alt+0 brings back 100%.
 - **Site zoom** for all sites at once, 50 to 300%. A zoom chosen on a site is remembered for it. On Android it is the text size.
 
 ### Android
 
-Tab groups, translation, your own accent colour, the password lock, the interface size and the default browser setting work on the phone too. Bookmarks are moved by an HTML file. Colour themes are for Windows only. There is no WireGuard and there are no extensions on Android.
+Tab groups, translation, your own accent colour, the password lock, incognito, the interface size and the default browser setting work on the phone too. Bookmarks are moved by an HTML file. Colour themes are for Windows only. There is no WireGuard and there are no extensions on Android.
 
 <p align="center"><img src="docs/screens/grid-phone-en.png" width="100%" alt="Orbit for Android: new tab, tab groups, translation, accent colour"></p>
 
@@ -79,6 +83,7 @@ Tab groups, translation, your own accent colour, the password lock, the interfac
 
 ## Limits
 
+- Incognito does not hide your IP address from sites or your provider. On Android it needs version 9 and changes only the name of the phone.
 - The password hides the windows but does not encrypt the profile files on the disk. A forgotten password cannot be recovered.
 - Themes, Chrome apps and Manifest V2 extensions cannot be installed. Extensions that need the side panel or address bar commands work only in part.
 - Ads built into the video itself may remain.
