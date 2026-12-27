@@ -71,7 +71,7 @@ And people who run their own AI server. Islory opens it in a panel on the right 
 - **A helper** that sums up an article or a video with subtitles, answers questions about the page and works on selected text.
 - **Tasks in steps.** It finds articles, opens the right ones and makes an answer with sources, a PDF, a CSV table or a note. It can also sum up the tables in your open tabs. It fills in no forms and sends nothing.
 - **History search in your own words**, such as “the article about pumps last week”.
-- **The same profiles on all your computers** through an Islory account, each with its bookmarks, history, groups and notes. A tab can be sent to another device and waits there in a list.
+- **The same profiles on all your computers and phones** through an Islory account, each with its bookmarks, history, groups and notes. A tab can be sent to another device and waits there in a list.
 - **Extensions from the Chrome Web Store** with their permissions explained before installing.
 - **Six themes**, each with a light version, any accent colour, and a new tab with a colour, a pattern or your photo.
 - **Incognito.** A separate window that leaves no history, cookies or cache on the disk. Sites see a random ordinary computer, and the window can ask for a password.
@@ -95,7 +95,7 @@ And people who run their own AI server. Islory opens it in a panel on the right 
 
 ### Android
 
-Tab groups, saved ones too, translation, reading mode, history by day, your own accent colour, the password lock, incognito, the interface size and the default browser setting work on the phone too. Bookmarks are moved by an HTML file. Colour themes are for Windows only. There is no WireGuard and there are no extensions on Android. With an Islory account the phone so far exchanges history, groups and open tabs of the main profile; the rest comes with its next version.
+Tab groups, saved ones too, translation, reading mode, history by day, your own accent colour, the password lock, incognito, the password vault with filling, commands in the AI chat, the interface size and the default browser setting work on the phone too. So do profiles, notes, to-dos, sent tabs, page summaries, history search in your own words, whole-page pictures, sound and video of all tabs, and rules for sites. AI tasks in steps and a separate network for a site are for Windows only. Bookmarks move through the account or by an HTML file. Colour themes are for Windows only. There is no WireGuard and there are no extensions on Android.
 
 <table>
 <tr><td align="center" width="50%"><img src="docs/screens/android-home.png" width="100%" alt="New tab"><br><sub>New tab</sub></td><td align="center" width="50%"><img src="docs/screens/android-tabs.png" width="100%" alt="Tab groups"><br><sub>Tab groups</sub></td></tr>
