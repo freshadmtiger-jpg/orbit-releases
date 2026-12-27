@@ -15,7 +15,7 @@
 <img alt="Лицензия не указана" src="https://img.shields.io/badge/%D0%BB%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F-%D0%BD%D0%B5%20%D1%83%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B0-6e7681?labelColor=3a3f47">
 </p>
 
-<p align="center"><b><a href="https://raw.githubusercontent.com/freshadmtiger-jpg/orbit-releases/main/windows/OrbitSetup.exe">Скачать для Windows</a> · <a href="https://raw.githubusercontent.com/freshadmtiger-jpg/orbit-releases/main/android/Orbit.apk">Скачать для Android</a></b></p>
+<p align="center"><b><a href="https://raw.githubusercontent.com/freshadmtiger-jpg/orbit-releases/main/windows/IslorySetup.exe">Скачать для Windows</a> · <a href="https://raw.githubusercontent.com/freshadmtiger-jpg/orbit-releases/main/android/Islory.apk">Скачать для Android</a></b></p>
 
 <p align="center">
 <a href="#кому-это-нужно">Кому это нужно</a> · <a href="#возможности">Возможности</a> · <a href="#islory-для-android">Android</a> · <a href="#приватность">Приватность</a> · <a href="#ограничения">Ограничения</a> · <a href="#лицензия">Лицензия</a>
@@ -27,8 +27,8 @@
 
 | | Что | Файл |
 |---|---|---|
-| **Windows** | Windows 10 и 11, 64 бита | [OrbitSetup.exe](https://raw.githubusercontent.com/freshadmtiger-jpg/orbit-releases/main/windows/OrbitSetup.exe) |
-| **Android** | Android 8 и новее | [Orbit.apk](https://raw.githubusercontent.com/freshadmtiger-jpg/orbit-releases/main/android/Orbit.apk) |
+| **Windows** | Windows 10 и 11, 64 бита | [IslorySetup.exe](https://raw.githubusercontent.com/freshadmtiger-jpg/orbit-releases/main/windows/IslorySetup.exe) |
+| **Android** | Android 8 и новее | [Islory.apk](https://raw.githubusercontent.com/freshadmtiger-jpg/orbit-releases/main/android/Islory.apk) |
 
 Windows может предупредить о неизвестном издателе. Нажмите «Подробнее» → «Выполнить в любом случае». Android попросит разрешить установку из браузера или файлового менеджера.
 

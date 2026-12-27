@@ -15,7 +15,7 @@ For Windows and Android.
 <img alt="No licence specified" src="https://img.shields.io/badge/licence-not%20specified-6e7681?labelColor=3a3f47">
 </p>
 
-<p align="center"><b><a href="https://raw.githubusercontent.com/freshadmtiger-jpg/orbit-releases/main/windows/OrbitSetup.exe">Download for Windows</a> · <a href="https://raw.githubusercontent.com/freshadmtiger-jpg/orbit-releases/main/android/Orbit.apk">Download for Android</a></b></p>
+<p align="center"><b><a href="https://raw.githubusercontent.com/freshadmtiger-jpg/orbit-releases/main/windows/IslorySetup.exe">Download for Windows</a> · <a href="https://raw.githubusercontent.com/freshadmtiger-jpg/orbit-releases/main/android/Islory.apk">Download for Android</a></b></p>
 
 <p align="center">
 <a href="#who-it-is-for">Who it is for</a> · <a href="#features">Features</a> · <a href="#privacy">Privacy</a> · <a href="#limits">Limits</a> · <a href="#licence">Licence</a>
@@ -27,8 +27,8 @@ For Windows and Android.
 
 | | What | File |
 |---|---|---|
-| **Windows** | Windows 10 and 11, 64-bit | [OrbitSetup.exe](https://raw.githubusercontent.com/freshadmtiger-jpg/orbit-releases/main/windows/OrbitSetup.exe) |
-| **Android** | Android 8 or newer | [Orbit.apk](https://raw.githubusercontent.com/freshadmtiger-jpg/orbit-releases/main/android/Orbit.apk) |
+| **Windows** | Windows 10 and 11, 64-bit | [IslorySetup.exe](https://raw.githubusercontent.com/freshadmtiger-jpg/orbit-releases/main/windows/IslorySetup.exe) |
+| **Android** | Android 8 or newer | [Islory.apk](https://raw.githubusercontent.com/freshadmtiger-jpg/orbit-releases/main/android/Islory.apk) |
 
 Windows may warn about an unknown publisher. Choose "More info" → "Run anyway". Android will ask you to allow installing from the browser or file manager. After that Islory looks for new versions itself: on Windows an update is installed at the next start, on the phone you confirm it.
 

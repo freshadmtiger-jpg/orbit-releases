@@ -26,17 +26,28 @@ jobs:
           for note in $(ls release-notes/v*.md | sort -V); do
             tag=$(basename "$note" .md)
             [[ "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
-            if gh release view "$tag" >/dev/null 2>&1; then echo "$tag is there"; continue; fi
+            # A note that names the new files also renames those of its release.
+            if gh release view "$tag" >/dev/null 2>&1; then
+              if grep -q IslorySetup "$note"; then
+                old=$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/$tag" --jq '.assets[] | select(.name | startswith("Orbit")) | "\(.id) \(.name)"')
+                if [ -n "$old" ]; then
+                  while read -r id name; do gh api -X PATCH "repos/$GITHUB_REPOSITORY/releases/assets/$id" -f name="Islory${name#Orbit}" --jq .name </dev/null; done <<< "$old"
+                  sed '1{/^<!-- commit:/d}' "$note" > notes.md
+                  gh release edit "$tag" --notes-file notes.md
+                fi
+              fi
+              echo "$tag is there"; continue
+            fi
             commit=$(sed -n '1s/^<!-- commit: \([0-9a-f]\{40\}\) -->$/\1/p' "$note")
             [ -n "$commit" ] || commit=$(git log --diff-filter=A --format=%H -1 -- "$note")
             git cat-file -e "$commit^{commit}"
             sed '1{/^<!-- commit:/d}' "$note" > notes.md
             rm -rf files; mkdir files
-            git show "$commit:windows/OrbitSetup.exe" > "files/OrbitSetup-${tag#v}.exe"
-            git show "$commit:android/Orbit.apk" > files/Orbit.apk
+            git show "$commit:windows/IslorySetup.exe" > "files/IslorySetup-${tag#v}.exe"
+            git show "$commit:android/Islory.apk" > files/Islory.apk
             android=$(git show "$commit:android/orbit.json" | jq -r .version)
             [[ "$android" =~ ^[0-9.]+$ ]]
-            mv files/Orbit.apk "files/Orbit-$android.apk"
+            mv files/Islory.apk "files/Islory-$android.apk"
             latest=false; [ "$note" = "$newest" ] && latest=true
             gh release create "$tag" files/* --target "$commit" --title "Islory ${tag#v}" --notes-file notes.md --latest=$latest
           done
