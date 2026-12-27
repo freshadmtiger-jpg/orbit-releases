@@ -56,6 +56,7 @@ And people who run their own AI server. Islory opens it in a panel on the right 
 
 ## Features
 
+- **Eight widgets on the new tab:** weather, news from a site you choose, a calendar with events, a to-do list, exchange rates, your latest note, world time and a timer. There is no grid: put each one anywhere and pull it to any size.
 - **Tab groups** with names and colours, sorted by site or, with your AI, by topic. Sorting can be undone or left on. Groups are saved in a row under the address bar and stay there when closed.
 - **Two sites side by side**, pinned tabs that fold to the icon of the site, and up to twelve named, coloured spaces in every profile.
 - **Separate windows.** Pull a tab or a whole group out into its own window and back again without reloading the page.
@@ -96,7 +97,7 @@ Tab groups, saved ones too, translation, reading mode, history by day, your own 
 ## Privacy
 
 - Islory collects nothing. Profiles, history, notes and your photo stay on the device.
-- Apart from the sites you open, it contacts GitHub for new versions, the Chrome Web Store for extension updates and the sites on your new tab for their icons.
+- Apart from the sites you open, it contacts GitHub for new versions, the Chrome Web Store for extension updates and the sites on your new tab for their icons. Widgets you add ask Open-Meteo for the weather at the city you choose, the National Bank of Ukraine for rates and your chosen site for news, all through the network of the profile.
 - You enter the AI token yourself. It is sent only to your own server, and so is the text you translate.
 - Only a salted hash of the password is stored.
 
