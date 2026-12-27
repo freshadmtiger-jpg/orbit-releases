@@ -38,5 +38,5 @@ jobs:
             [[ "$android" =~ ^[0-9.]+$ ]]
             mv files/Orbit.apk "files/Orbit-$android.apk"
             latest=false; [ "$note" = "$newest" ] && latest=true
-            gh release create "$tag" files/* --target "$commit" --title "Orbit ${tag#v}" --notes-file notes.md --latest=$latest
+            gh release create "$tag" files/* --target "$commit" --title "Islory ${tag#v}" --notes-file notes.md --latest=$latest
           done

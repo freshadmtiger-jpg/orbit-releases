@@ -1,8 +1,6 @@
 <p align="right"><a href="README.md">Русский</a> · <b>English</b></p>
 
-<p align="center"><img src="docs/screens/icon.png" width="96" alt=""></p>
-
-<h1 align="center">Orbit</h1>
+<h1 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screens/islory-dark-theme.png"><img src="docs/screens/islory-light-theme.png" width="360" alt="Islory"></picture></h1>
 
 <p align="center">
 <b>A browser where every profile has its own network and your own AI translates the pages.</b><br>
@@ -23,7 +21,7 @@ For Windows and Android.
 <a href="#who-it-is-for">Who it is for</a> · <a href="#features">Features</a> · <a href="#privacy">Privacy</a> · <a href="#limits">Limits</a> · <a href="#licence">Licence</a>
 </p>
 
-<p align="center"><img src="docs/screens/desktop-main.png" width="100%" alt="Orbit for Windows: tab groups on top, an article in English and the translator panel on the right"></p>
+<p align="center"><img src="docs/screens/desktop-main.png" width="100%" alt="Islory for Windows: tab groups on top, an article in English and the translator panel on the right"></p>
 
 ## Download
 
@@ -32,13 +30,13 @@ For Windows and Android.
 | **Windows** | Windows 10 and 11, 64-bit | [OrbitSetup.exe](https://raw.githubusercontent.com/freshadmtiger-jpg/orbit-releases/main/windows/OrbitSetup.exe) |
 | **Android** | Android 8 or newer | [Orbit.apk](https://raw.githubusercontent.com/freshadmtiger-jpg/orbit-releases/main/android/Orbit.apk) |
 
-Windows may warn about an unknown publisher. Choose "More info" → "Run anyway". Android will ask you to allow installing from the browser or file manager. After that Orbit looks for new versions itself: on Windows an update is installed at the next start, on the phone you confirm it.
+Windows may warn about an unknown publisher. Choose "More info" → "Run anyway". Android will ask you to allow installing from the browser or file manager. After that Islory looks for new versions itself: on Windows an update is installed at the next start, on the phone you confirm it.
 
 ## Who it is for
 
 People who keep work, private life and several networks in one browser. Each profile has its own sign-ins, tabs, bookmarks and its own proxy or WireGuard.
 
-And people who run their own AI server. Orbit opens it in a panel on the right and uses it to translate pages and sort tabs.
+And people who run their own AI server. Islory opens it in a panel on the right and uses it to translate pages and sort tabs.
 
 <p align="center"><img src="docs/screens/grid-desktop-en.png" width="100%" alt="Suggestions in the address bar, two sites side by side, a new tab with a pattern, light theme, Ocean theme, own accent colour"></p>
 
@@ -48,8 +46,13 @@ And people who run their own AI server. Orbit opens it in a panel on the right a
 
 - **Tab groups** with names and colours, sorted by site or, with your AI, by topic. Sorting can be undone or left on. Groups are saved in a row under the address bar and stay there when closed.
 - **Two sites side by side**, pinned tabs that fold to the icon of the site, and up to twelve named, coloured spaces in every profile.
+- **Separate windows.** Pull a tab or a whole group out into its own window and back again without reloading the page.
 - **An address bar with suggestions** from tabs, bookmarks, history and commands. It opens in place.
-- **WireGuard, HTTP or SOCKS5 per profile.** No driver and no administrator rights. If the tunnel fails, the profile stays offline.
+- **Search suggestions** and a choice of engine: Google, Yandex, DuckDuckGo, Bing, Brave or Ecosia. Suggestions can be turned off.
+- **Tabs in a column on the left**, search over the tabs of all windows, a bookmarks bar and a downloads window.
+- **A site panel at the lock**: camera, microphone, notifications, cookies and zoom for that site.
+- **The keys you know from Chrome** and mouse gestures, all listed in the settings.
+- **WireGuard, HTTP or SOCKS5 per profile.** No driver and no administrator rights. If the tunnel fails, the profile stays offline. Turning it on or off does not sign you out of sites.
 - **Translation in place.** Links and buttons keep working, and one click brings the original back.
 - **AI chat over the page**, which does not move the page. The same chat takes browser commands such as “close the second tab”.
 - **Extensions from the Chrome Web Store** with their permissions explained before installing.
@@ -63,20 +66,21 @@ And people who run their own AI server. Orbit opens it in a panel on the right a
 - **Notes** in a panel on the right: search, pinning, autosave, a link to the page or the selected text.
 - **History by day.** History, cookies and site cache are cleared separately.
 - **Reading mode** for articles and AI chats: just the text, in your size and font.
-- **Moving in from another browser.** Bookmarks, history and extensions from Chrome, Edge, Opera, Brave, Yandex, Vivaldi, and bookmarks and history from Firefox. Saved tab groups come along from Chrome and its relatives, and a second browser profile gets its own profile in Orbit. Export to a file as well. Passwords and cookies are never read.
-- **Default browser.** Links from other programs open in the Orbit that is already running.
+- **Moving in from another browser.** Bookmarks, history and extensions from Chrome, Edge, Opera, Brave, Yandex, Vivaldi, and bookmarks and history from Firefox. Saved tab groups come along from Chrome and its relatives, and a second browser profile gets its own profile in Islory. Export to a file as well. Passwords and cookies are never read.
+- **A short first setup**: language, look, moving in and the default browser. Any step can be skipped.
+- **Default browser.** Links from other programs open in the Islory that is already running.
 - **Interface size** from 50 to 120%, separate from the zoom of sites. Ctrl+Alt+0 brings back 100%.
 - **Site zoom** for all sites at once, 50 to 300%. A zoom chosen on a site is remembered for it. On Android it is the text size.
 
 ### Android
 
-Tab groups, translation, your own accent colour, the password lock, incognito, the interface size and the default browser setting work on the phone too. Bookmarks are moved by an HTML file. Colour themes are for Windows only. There is no WireGuard and there are no extensions on Android.
+Tab groups, saved ones too, translation, reading mode, history by day, your own accent colour, the password lock, incognito, the interface size and the default browser setting work on the phone too. Bookmarks are moved by an HTML file. Colour themes are for Windows only. There is no WireGuard and there are no extensions on Android.
 
-<p align="center"><img src="docs/screens/grid-phone-en.png" width="100%" alt="Orbit for Android: new tab, tab groups, translation, accent colour"></p>
+<p align="center"><img src="docs/screens/grid-phone-en.png" width="100%" alt="Islory for Android: new tab, tab groups, translation, accent colour"></p>
 
 ## Privacy
 
-- Orbit collects nothing. Profiles, history, notes and your photo stay on the device.
+- Islory collects nothing. Profiles, history, notes and your photo stay on the device.
 - Apart from the sites you open, it contacts GitHub for new versions, the Chrome Web Store for extension updates and the sites on your new tab for their icons.
 - You enter the AI token yourself. It is sent only to your own server, and so is the text you translate.
 - Only a salted hash of the password is stored.
@@ -92,4 +96,4 @@ Tab groups, translation, your own accent colour, the password lock, incognito, t
 
 ## Licence
 
-No licence has been specified yet. The Google Sans font is under the [SIL Open Font License](font-license.txt), the [Phosphor](https://phosphoricons.com) icons are under the [MIT licence](icons-license.txt), and the ad domains come from [StevenBlack/hosts](https://github.com/StevenBlack/hosts). Google, Chrome, Windows and Android are trademarks of their owners, and Orbit is not affiliated with them.
+No licence has been specified yet. The Google Sans font is under the [SIL Open Font License](font-license.txt), the [Phosphor](https://phosphoricons.com) icons are under the [MIT licence](icons-license.txt), and the ad domains come from [StevenBlack/hosts](https://github.com/StevenBlack/hosts). Google, Chrome, Windows and Android are trademarks of their owners, and Islory is not affiliated with them.
