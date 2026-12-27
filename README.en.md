@@ -67,7 +67,11 @@ And people who run their own AI server. Islory opens it in a panel on the right 
 - **The keys you know from Chrome** and mouse gestures, all listed in the settings.
 - **WireGuard, HTTP or SOCKS5 per profile.** No driver and no administrator rights. If the tunnel fails, the profile stays offline. Turning it on or off does not sign you out of sites.
 - **Translation in place.** Links and buttons keep working, and one click brings the original back.
-- **AI chat over the page**, which does not move the page. The same chat takes browser commands such as “close the second tab”.
+- **AI chat over the page**, which does not move the page. The same chat takes browser commands such as “close the second tab”, and frequent ones are buttons above it.
+- **A helper** that sums up an article or a video with subtitles, answers questions about the page and works on selected text.
+- **Tasks in steps.** It finds articles, opens the right ones and makes an answer with sources, a PDF, a CSV table or a note. It can also sum up the tables in your open tabs. It fills in no forms and sends nothing.
+- **History search in your own words**, such as “the article about pumps last week”.
+- **The same profiles on all your computers** through an Islory account, each with its bookmarks, history, groups and notes. A tab can be sent to another device and waits there in a list.
 - **Extensions from the Chrome Web Store** with their permissions explained before installing.
 - **Six themes**, each with a light version, any accent colour, and a new tab with a colour, a pattern or your photo.
 - **Incognito.** A separate window that leaves no history, cookies or cache on the disk. Sites see a random ordinary computer, and the window can ask for a password.
@@ -76,7 +80,10 @@ And people who run their own AI server. Islory opens it in a panel on the right 
 - **A quick start and less memory**: only the open tab is loaded, and forgotten ones go to sleep.
 - **A password lock** after 15 or 30 minutes, one or three hours away, together with Windows or by a button.
 - **Ad blocking**, video in its own window.
-- **A password vault** with search, import from Chrome, Edge and Firefox and filling on sites. Passwords are encrypted for your Windows account and stay on the computer.
+- **Sound and video of all tabs in one window:** pause, seeking, speed, volume up to 400%.
+- **A picture of the whole page** with cropping, arrows, a marker, text and a mosaic.
+- **Rules for a single site:** dark look, zoom, ads and network.
+- **A password vault** with search, import from Chrome, Edge and Firefox and filling on sites. It makes a strong password when you sign up and shows where passwords repeat. Passwords are encrypted for your Windows account and stay on the computer unless you turn on their sync.
 - **Notes** in a panel on the right: search, pinning, autosave, a link to the page or the selected text.
 - **History by day.** History, cookies and site cache are cleared separately.
 - **Reading mode** for articles and AI chats: just the text, in your size and font.
@@ -88,7 +95,7 @@ And people who run their own AI server. Islory opens it in a panel on the right 
 
 ### Android
 
-Tab groups, saved ones too, translation, reading mode, history by day, your own accent colour, the password lock, incognito, the interface size and the default browser setting work on the phone too. Bookmarks are moved by an HTML file. Colour themes are for Windows only. There is no WireGuard and there are no extensions on Android.
+Tab groups, saved ones too, translation, reading mode, history by day, your own accent colour, the password lock, incognito, the interface size and the default browser setting work on the phone too. Bookmarks are moved by an HTML file. Colour themes are for Windows only. There is no WireGuard and there are no extensions on Android. With an Islory account the phone so far exchanges history, groups and open tabs of the main profile; the rest comes with its next version.
 
 <table>
 <tr><td align="center" width="50%"><img src="docs/screens/android-home.png" width="100%" alt="New tab"><br><sub>New tab</sub></td><td align="center" width="50%"><img src="docs/screens/android-tabs.png" width="100%" alt="Tab groups"><br><sub>Tab groups</sub></td></tr>
@@ -97,9 +104,9 @@ Tab groups, saved ones too, translation, reading mode, history by day, your own 
 
 ## Privacy
 
-- Islory collects nothing. Profiles, history, notes and your photo stay on the device.
+- Islory collects nothing. Profiles, history, notes and your photo stay on the device until you turn on sync yourself.
 - Apart from the sites you open, it contacts GitHub for new versions, the Chrome Web Store for extension updates and the sites on your new tab for their icons. Widgets you add ask Open-Meteo for the weather at the city you choose, the National Bank of Ukraine for rates and your chosen site for news, all through the network of the profile.
-- You enter the AI token yourself. It is sent only to your own server, and so is the text you translate.
+- You enter the AI token yourself. It is sent only to your own server, and so are the text you translate, the pages you ask it to read and the titles from your history when you search in your own words.
 - Only a salted hash of the password is stored.
 
 ## Limits
@@ -108,8 +115,8 @@ Tab groups, saved ones too, translation, reading mode, history by day, your own 
 - The password hides the windows but does not encrypt the profile files on the disk. A forgotten password cannot be recovered.
 - Themes, Chrome apps and Manifest V2 extensions cannot be installed. Extensions that need the side panel or address bar commands work only in part.
 - Ads built into the video itself may remain.
-- Translation, chat and sorting by topic need your own AI server.
-- Sync between Windows and Android is optional: an account with a login and a password, no email. If the password is forgotten, the data on the server cannot be recovered; it stays on your devices.
+- Translation, chat, the helper and sorting by topic need your own AI server.
+- Sync between Windows and Android is optional: an account with a login and a password, no email. If the password is forgotten, the data on the server cannot be recovered; it stays on your devices. Profiles, bookmarks, 90 days of history, saved groups, open and sent tabs, notes, to-dos and events are encrypted on the device; passwords only if you turn them on separately.
 
 ## Licence
 
