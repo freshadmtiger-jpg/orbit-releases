@@ -108,7 +108,7 @@ Tab groups, saved ones too, translation, reading mode, history by day, your own 
 - Themes, Chrome apps and Manifest V2 extensions cannot be installed. Extensions that need the side panel or address bar commands work only in part.
 - Ads built into the video itself may remain.
 - Translation, chat and sorting by topic need your own AI server.
-- The Windows and Android versions do not sync with each other.
+- Sync between Windows and Android is optional: an account with a login and a password, no email. If the password is forgotten, the data on the server cannot be recovered; it stays on your devices.
 
 ## Licence
 
