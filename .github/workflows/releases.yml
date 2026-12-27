@@ -36,6 +36,17 @@ jobs:
                   gh release edit "$tag" --notes-file notes.md
                 fi
               fi
+              # A new Android version between two Windows ones: the newest release gets its file and the changed note.
+              if [ "$note" = "$newest" ]; then
+                apk="Islory-$(jq -r .version android/orbit.json).apk"; have=$(gh release view "$tag" --json assets --jq '.assets[].name')
+                if grep -qF "$apk" "$note" && ! grep -qxF "$apk" <<< "$have"; then
+                  rm -rf files; mkdir files; cp android/Islory.apk "files/$apk"
+                  gh release upload "$tag" "files/$apk"
+                  for name in $(grep '\.apk$' <<< "$have"); do gh release delete-asset "$tag" "$name" --yes; done
+                  sed '1{/^<!-- commit:/d}' "$note" > notes.md
+                  gh release edit "$tag" --notes-file notes.md
+                fi
+              fi
               echo "$tag is there"; continue
             fi
             commit=$(sed -n '1s/^<!-- commit: \([0-9a-f]\{40\}\) -->$/\1/p' "$note")
