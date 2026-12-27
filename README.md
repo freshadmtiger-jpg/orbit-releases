@@ -21,7 +21,7 @@
 <a href="#кому-это-нужно">Кому это нужно</a> · <a href="#возможности">Возможности</a> · <a href="#islory-для-android">Android</a> · <a href="#приватность">Приватность</a> · <a href="#ограничения">Ограничения</a> · <a href="#лицензия">Лицензия</a>
 </p>
 
-<p align="center"><img src="docs/screens/desktop-main.png" width="100%" alt="Islory для Windows: группы вкладок сверху, статья на английском и панель переводчика справа"></p>
+<p align="center"><img src="docs/screens/windows-translate.png" width="100%" alt="Islory для Windows: группы вкладок сверху, статья на английском и панель переводчика справа"></p>
 
 ## Скачать
 
@@ -40,7 +40,19 @@ Windows может предупредить о неизвестном издат
 
 И тем, у кого есть свой сервер ИИ. Islory открывает его в панели справа и поручает ему перевод страниц и сортировку вкладок.
 
-<p align="center"><img src="docs/screens/grid-desktop.png" width="100%" alt="Подсказки в адресной строке, два сайта рядом, новая вкладка с узором, светлая тема, тема «Океан», свой цвет акцента"></p>
+<p align="center"><img src="docs/screens/windows-address.png" width="100%" alt="Подсказки прямо в адресной строке"><br><sub>Подсказки прямо в адресной строке</sub></p>
+
+<p align="center"><img src="docs/screens/windows-split.png" width="100%" alt="Два сайта рядом"><br><sub>Два сайта рядом</sub></p>
+
+<p align="center"><img src="docs/screens/windows-column.png" width="100%" alt="Вкладки столбиком слева"><br><sub>Вкладки столбиком слева</sub></p>
+
+<p align="center"><img src="docs/screens/windows-new-tab.png" width="100%" alt="Новая вкладка со своим фоном и узором"><br><sub>Новая вкладка со своим фоном и узором</sub></p>
+
+<p align="center"><img src="docs/screens/windows-light.png" width="100%" alt="Светлая тема"><br><sub>Светлая тема</sub></p>
+
+<p align="center"><img src="docs/screens/windows-ocean.png" width="100%" alt="Тема «Океан»"><br><sub>Тема «Океан»</sub></p>
+
+<p align="center"><img src="docs/screens/windows-accent.png" width="100%" alt="Свой цвет акцента"><br><sub>Свой цвет акцента</sub></p>
 
 <p align="center"><sub>На скриншотах выдуманные сайты. Интерфейс настоящий.</sub></p>
 
@@ -119,7 +131,10 @@ socks5://127.0.0.1:1080
 
 Группы вкладок, в том числе сохранённые, перевод, режим чтения, история по дням, свой цвет акцента, размер интерфейса, блокировка паролем, инкогнито и выбор браузером по умолчанию есть и на телефоне. Закладки переносятся файлом HTML. Шести тем там пока нет, оформление одно. WireGuard и расширений на Android нет.
 
-<p align="center"><img src="docs/screens/grid-phone.png" width="100%" alt="Islory для Android: новая вкладка, группы вкладок, перевод, цвет акцента"></p>
+<table>
+<tr><td align="center" width="50%"><img src="docs/screens/android-home.png" width="100%" alt="Новая вкладка"><br><sub>Новая вкладка</sub></td><td align="center" width="50%"><img src="docs/screens/android-tabs.png" width="100%" alt="Группы вкладок"><br><sub>Группы вкладок</sub></td></tr>
+<tr><td align="center" width="50%"><img src="docs/screens/android-translate.png" width="100%" alt="Перевод"><br><sub>Перевод</sub></td><td align="center" width="50%"><img src="docs/screens/android-tone.png" width="100%" alt="Внешний вид"><br><sub>Внешний вид</sub></td></tr>
+</table>
 
 ## Приватность
 

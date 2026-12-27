@@ -21,7 +21,7 @@ For Windows and Android.
 <a href="#who-it-is-for">Who it is for</a> · <a href="#features">Features</a> · <a href="#privacy">Privacy</a> · <a href="#limits">Limits</a> · <a href="#licence">Licence</a>
 </p>
 
-<p align="center"><img src="docs/screens/desktop-main.png" width="100%" alt="Islory for Windows: tab groups on top, an article in English and the translator panel on the right"></p>
+<p align="center"><img src="docs/screens/windows-translate.png" width="100%" alt="Islory for Windows: tab groups on top, an article in English and the translator panel on the right"></p>
 
 ## Download
 
@@ -38,7 +38,19 @@ People who keep work, private life and several networks in one browser. Each pro
 
 And people who run their own AI server. Islory opens it in a panel on the right and uses it to translate pages and sort tabs.
 
-<p align="center"><img src="docs/screens/grid-desktop-en.png" width="100%" alt="Suggestions in the address bar, two sites side by side, a new tab with a pattern, light theme, Ocean theme, own accent colour"></p>
+<p align="center"><img src="docs/screens/windows-address.png" width="100%" alt="Suggestions inside the address bar"><br><sub>Suggestions inside the address bar</sub></p>
+
+<p align="center"><img src="docs/screens/windows-split.png" width="100%" alt="Two sites side by side"><br><sub>Two sites side by side</sub></p>
+
+<p align="center"><img src="docs/screens/windows-column.png" width="100%" alt="Tabs in a column on the left"><br><sub>Tabs in a column on the left</sub></p>
+
+<p align="center"><img src="docs/screens/windows-new-tab.png" width="100%" alt="A new tab with your own background and pattern"><br><sub>A new tab with your own background and pattern</sub></p>
+
+<p align="center"><img src="docs/screens/windows-light.png" width="100%" alt="Light theme"><br><sub>Light theme</sub></p>
+
+<p align="center"><img src="docs/screens/windows-ocean.png" width="100%" alt="Ocean theme"><br><sub>Ocean theme</sub></p>
+
+<p align="center"><img src="docs/screens/windows-accent.png" width="100%" alt="Your own accent colour"><br><sub>Your own accent colour</sub></p>
 
 <p align="center"><sub>The sites in the screenshots are made up, the interface is real. It is shown in Russian and is also available in English and Ukrainian.</sub></p>
 
@@ -76,7 +88,10 @@ And people who run their own AI server. Islory opens it in a panel on the right 
 
 Tab groups, saved ones too, translation, reading mode, history by day, your own accent colour, the password lock, incognito, the interface size and the default browser setting work on the phone too. Bookmarks are moved by an HTML file. Colour themes are for Windows only. There is no WireGuard and there are no extensions on Android.
 
-<p align="center"><img src="docs/screens/grid-phone-en.png" width="100%" alt="Islory for Android: new tab, tab groups, translation, accent colour"></p>
+<table>
+<tr><td align="center" width="50%"><img src="docs/screens/android-home.png" width="100%" alt="New tab"><br><sub>New tab</sub></td><td align="center" width="50%"><img src="docs/screens/android-tabs.png" width="100%" alt="Tab groups"><br><sub>Tab groups</sub></td></tr>
+<tr><td align="center" width="50%"><img src="docs/screens/android-translate.png" width="100%" alt="Translation"><br><sub>Translation</sub></td><td align="center" width="50%"><img src="docs/screens/android-tone.png" width="100%" alt="Appearance"><br><sub>Appearance</sub></td></tr>
+</table>
 
 ## Privacy
 
