@@ -72,7 +72,7 @@ And people who run their own AI server. Islory opens it in a panel on the right 
 - **Tasks in steps.** It finds articles, opens the right ones and makes an answer with sources, a PDF, a CSV table or a note. It can also sum up the tables in your open tabs. It fills in no forms and sends nothing.
 - **History search in your own words**, such as “the article about pumps last week”.
 - **The same profiles on all your computers and phones** through an Islory account, each with its bookmarks, history, groups and notes. A tab can be sent to another device and waits there in a list.
-- **Extensions from the Chrome Web Store** with their permissions explained before installing.
+- **Extensions from the Chrome Web Store** with their permissions explained before installing. A button in the toolbar lists them to open, pin or manage.
 - **Six themes**, each with a light version, any accent colour, and a new tab with a colour, a pattern or your photo.
 - **Incognito.** A separate window that leaves no history, cookies or cache on the disk. Sites see a random ordinary computer, and the window can ask for a password.
 - **Links to Zoom, Telegram and other programs** open after a question, which can be remembered for a site.
@@ -105,7 +105,7 @@ Tab groups, saved ones too, translation, reading mode, history by day, your own 
 ## Privacy
 
 - Islory collects nothing. Profiles, history, notes and your photo stay on the device until you turn on sync yourself.
-- Apart from the sites you open, it contacts GitHub for new versions, the Chrome Web Store for extension updates and the sites on your new tab for their icons. Widgets you add ask Open-Meteo for the weather at the city you choose, the National Bank of Ukraine for rates and your chosen site for news, all through the network of the profile.
+- Apart from the sites you open, it contacts GitHub for new versions, the Chrome Web Store for extension updates and the sites on your new tab, in your bookmarks and history for their icons. Widgets you add ask Open-Meteo for the weather at the city you choose, the National Bank of Ukraine for rates and your chosen site for news, all through the network of the profile.
 - You enter the AI token yourself. It is sent only to your own server, and so are the text you translate, the pages you ask it to read and the titles from your history when you search in your own words.
 - Only a salted hash of the password is stored.
 
