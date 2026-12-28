@@ -63,13 +63,17 @@ And people who run their own AI server. Islory opens it in a panel on the right 
 - **An address bar with suggestions** from tabs, bookmarks, history and commands. It opens in place.
 - **Search suggestions** and a choice of engine: Google, Yandex, DuckDuckGo, Bing, Brave or Ecosia. Suggestions can be turned off.
 - **Tabs in a column on the left**, search over the tabs of all windows, a bookmarks bar and a downloads window.
+- **Watching a page.** Islory tells when a price changes, a product is back in stock or a new episode is out.
+- **A quick look at a link.** Shift and a click open the page over the current one.
 - **A site panel at the lock**: camera, microphone, notifications, cookies and zoom for that site.
 - **The keys you know from Chrome** and mouse gestures, all listed in the settings.
 - **WireGuard, HTTP or SOCKS5 per profile.** No driver and no administrator rights. If the tunnel fails, the profile stays offline. Turning it on or off does not sign you out of sites.
 - **Translation in place.** Links and buttons keep working, and one click brings the original back.
 - **AI chat over the page**, which does not move the page. The same chat takes browser commands such as “close the second tab”, and frequent ones are buttons above it.
 - **A helper** that sums up an article or a video with subtitles, answers questions about the page and works on selected text.
-- **Tasks in steps.** It finds articles, opens the right ones and makes an answer with sources, a PDF, a CSV table or a note. It can also sum up the tables in your open tabs. It fills in no forms and sends nothing.
+- **Tasks in steps.** It finds articles, opens the right ones and makes an answer with sources, a PDF, a CSV table or a note. It can also sum up the tables in your open tabs.
+- **Work on sites.** It fills in a form, chooses and presses for you. Every step is visible, and Islory asks before sending, buying and deleting. Only you enter passwords and card details.
+- **Video subtitles** translated over the video while you watch.
 - **History search in your own words**, such as “the article about pumps last week”.
 - **The same profiles on all your computers and phones** through an Islory account, each with its bookmarks, history, groups and notes. A tab can be sent to another device and waits there in a list.
 - **Extensions from the Chrome Web Store** with their permissions explained before installing. A button in the toolbar lists them to open, pin or manage.
@@ -77,8 +81,8 @@ And people who run their own AI server. Islory opens it in a panel on the right 
 - **Incognito.** A separate window that leaves no history, cookies or cache on the disk. Sites see a random ordinary computer, and the window can ask for a password.
 - **Links to Zoom, Telegram and other programs** open after a question, which can be remembered for a site.
 - **A narrow window**, down to about 400 pixels. Buttons that do not fit move to the menu.
-- **A quick start and less memory**: only the open tab is loaded, and forgotten ones go to sleep.
-- **A password lock** after 15 or 30 minutes, one or three hours away, together with Windows or by a button.
+- **A quick start and less memory**: only the open tab is loaded, and forgotten ones go to sleep. A saving mode starts on battery.
+- **A password lock** after 15 or 30 minutes, one or three hours away, together with Windows or by a button. Windows Hello opens it too.
 - **Ad blocking**, video in its own window.
 - **Sound and video of all tabs in one window:** pause, seeking, speed, volume up to 400%.
 - **A picture of the whole page** with cropping, arrows, a marker, text and a mosaic.
