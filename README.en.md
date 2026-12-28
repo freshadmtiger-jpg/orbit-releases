@@ -99,7 +99,7 @@ And people who run their own AI server. Islory opens it in a panel on the right 
 
 ### Android
 
-Tab groups, saved ones too, translation, reading mode, history by day, your own accent colour, the password lock, incognito, the password vault with filling, commands in the AI chat, the interface size and the default browser setting work on the phone too. So do profiles, notes, to-dos, sent tabs, page summaries, history search in your own words, whole-page pictures, sound and video of all tabs, and rules for sites. AI tasks in steps and a separate network for a site are for Windows only. Bookmarks move through the account or by an HTML file. Colour themes are for Windows only. There is no WireGuard and there are no extensions on Android.
+Tab groups, saved ones too, translation, reading mode, history by day, your own accent colour, the password lock, incognito, the password vault with filling, commands in the AI chat, the interface size and the default browser setting work on the phone too. So do profiles, notes, to-dos, sent tabs, page summaries, history search in your own words, whole-page pictures, sound and video of all tabs, and rules for sites. A long press opens a link in a quick look, the phone itself watches a page for its price, stock, new episodes and news, the AI translates video subtitles, and the helper fills in forms and presses buttons on a site when you ask. AI tasks that make files and a separate network for a site are for Windows only. Bookmarks move through the account or by an HTML file. Colour themes are for Windows only. There is no WireGuard and there are no extensions on Android.
 
 <table>
 <tr><td align="center" width="50%"><img src="docs/screens/android-home.png" width="100%" alt="New tab"><br><sub>New tab</sub></td><td align="center" width="50%"><img src="docs/screens/android-tabs.png" width="100%" alt="Tab groups"><br><sub>Tab groups</sub></td></tr>
@@ -117,7 +117,7 @@ Tab groups, saved ones too, translation, reading mode, history by day, your own 
 
 - Incognito does not hide your IP address from sites or your provider. On Android it needs version 9 and changes only the name of the phone.
 - The password hides the windows but does not encrypt the profile files on the disk. A forgotten password cannot be recovered.
-- Themes, Chrome apps and Manifest V2 extensions cannot be installed. Extensions that need the side panel or address bar commands work only in part.
+- Themes, Chrome apps and Manifest V2 extensions cannot be installed. The side panel of an extension opens with a click on its icon. Tab groups made by an extension are seen only by that extension. Address bar commands do not work.
 - Ads built into the video itself may remain.
 - Translation, chat, the helper and sorting by topic need your own AI server.
 - Sync between Windows and Android is optional: an account with a login and a password, no email. If the password is forgotten, the data on the server cannot be recovered; it stays on your devices. Profiles, bookmarks, 90 days of history, saved groups, open and sent tabs, notes, to-dos and events are encrypted on the device; passwords only if you turn them on separately.
