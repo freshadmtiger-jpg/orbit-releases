@@ -109,6 +109,7 @@ Tab groups, saved ones too, translation, reading mode, history by day, your own 
 ## Privacy
 
 - Islory collects nothing. Profiles, history, notes and your photo stay on the device until you turn on sync yourself.
+- **A computer of an organisation.** When the Nexus Control service is installed on Windows, Islory gives it the version, a few protection switches and the daily number of starts, crashes, updates and blocked requests. History, addresses, cookies, passwords and names of profiles are not sent. Islory says so when it first connects and in the window about updates.
 - Apart from the sites you open, it contacts GitHub for new versions, the Chrome Web Store for extension updates and the sites on your new tab, in your bookmarks and history for their icons. Widgets you add ask Open-Meteo for the weather at the city you choose, the National Bank of Ukraine for rates and your chosen site for news, all through the network of the profile.
 - You enter the AI token yourself. It is sent only to your own server, and so are the text you translate, the pages you ask it to read and the titles from your history when you search in your own words.
 - Only a salted hash of the password is stored.
