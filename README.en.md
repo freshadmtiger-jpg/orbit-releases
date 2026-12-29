@@ -91,6 +91,7 @@ And people who run their own AI server. Islory opens it in a panel on the right 
 - **Notes** in a panel on the right: search, pinning, autosave, a link to the page or the selected text.
 - **History by day.** History, cookies and site cache are cleared separately.
 - **Reading mode** for articles and AI chats: just the text, in your size and font.
+- **PDF viewer:** page pictures, search, highlighting, drawing and text notes, saving the text as Markdown. Text on scans in Russian, Ukrainian and English is recognised on the computer itself. `.md` files open as a formatted page. Windows only for now.
 - **Moving in from another browser.** Bookmarks, history and extensions from Chrome, Edge, Opera, Brave, Yandex, Vivaldi, and bookmarks and history from Firefox. Saved tab groups come along from Chrome and its relatives, and a second browser profile gets its own profile in Islory. Export to a file as well. Passwords come with a CSV file you export yourself, cookies are never read.
 - **A short first setup**: language, look, moving in and the default browser. Any step can be skipped.
 - **Default browser.** Links from other programs open in the Islory that is already running.
