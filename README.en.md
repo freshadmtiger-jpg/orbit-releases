@@ -8,7 +8,7 @@ For Windows and Android.
 </p>
 
 <p align="center">
-<img alt="Windows version" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Ffreshadmtiger-jpg%2Forbit-releases%2Fmain%2Fwindows%2Forbit.json&query=%24.version&label=Windows%20version&labelColor=3a3f47&color=e8925a">
+<img alt="Windows version" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Ffreshadmtiger-jpg%2Forbit-releases%2Fmain%2Fwindows%2Fupdate.json&query=%24.version&label=Windows%20version&labelColor=3a3f47&color=e8925a">
 <img alt="Android version" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Ffreshadmtiger-jpg%2Forbit-releases%2Fmain%2Fandroid%2Forbit.json&query=%24.version&label=Android%20version&labelColor=3a3f47&color=e8925a">
 <img alt="Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?labelColor=3a3f47">
 <img alt="Android 8 or newer" src="https://img.shields.io/badge/Android-8%2B-3ddc84?labelColor=3a3f47">
